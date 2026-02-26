@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Real-Life Balance Blueprint</title>
+  <meta name="description" content="A troubleshooting playbook for nontraditional college students balancing work, school, and personal life." />
+  <style>
+    :root {
+      --bg: #0b0c10;
+      --card: #11131a;
+      --text: #e9edf5;
+      --muted: #b7c0d6;
+      --link: #8ab4f8;
+      --border: rgba(255,255,255,0.10);
+      --code: rgba(255,255,255,0.06);
+      --max: 860px;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(0,0,0,0.35);
+    }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: radial-gradient(1200px 800px at 20% 0%, #141628 0%, var(--bg) 50%) fixed;
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      padding: 56px 16px 24px;
+    }
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+    .title {
+      font-size: clamp(28px, 4vw, 44px);
+      letter-spacing: -0.02em;
+      margin: 0 0 8px;
+    }
+    .subtitle {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 10px;
+    }
+    .pillbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .pill {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: rgba(255,255,255,0.04);
+      font-size: 13px;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .pill:hover {
+      border-color: rgba(255,255,255,0.22);
+    }
+    main {
+      padding: 0 16px 64px;
+    }
+    nav.toc {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 18px;
+      margin: 0 0 22px;
+    }
+    nav.toc h2 {
+      font-size: 14px;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 8px;
+    }
+    nav.toc a {
+      color: var(--link);
+      text-decoration: none;
+      display: inline-block;
+      padding: 6px 0;
+      font-size: 15px;
+    }
+    section.card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 22px 22px;
+      margin: 0 0 18px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 22px;
+      letter-spacing: -0.01em;
+    }
+    p { margin: 10px 0; }
+    ul { margin: 10px 0 10px 22px; }
+    a { color: var(--link); }
+    .callout {
+      border-left: 4px solid rgba(138,180,248,0.65);
+      padding: 10px 12px;
+      background: rgba(138,180,248,0.10);
+      border-radius: 10px;
+      color: var(--text);
+      margin: 12px 0;
+    }
+    .small {
+      color: var(--muted);
+      font-size: 14px;
+    }
+    footer {
+      padding: 28px 16px 44px;
+      color: var(--muted);
+      text-align: center;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 18px 0;
+    }
+    code {
+      background: var(--code);
+      padding: 2px 6px;
+      border-radius: 8px;
+      font-size: 0.95em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1 class="title">Real-Life Balance Blueprint</h1>
+      <p class="subtitle">A troubleshooting playbook for nontraditional college students balancing work, school, and personal life</p>
+      <p class="meta"><strong>By Arnold Archaga</strong> • <strong>Last updated:</strong> February 26, 2026</p>
+      <div class="pillbar">
+        <a class="pill" href="#start">Start here</a>
+        <a class="pill" href="#weekly">Weekly plan (15 min)</a>
+        <a class="pill" href="#eisenhower">Prioritize fast</a>
+        <a class="pill" href="#short">30–60 minute sessions</a>
+        <a class="pill" href="#burnout">Stress & burnout</a>
+        <a class="pill" href="#tools">Tools</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="callout">
+        <strong>How to use this guide (60 seconds):</strong> Pick the section that matches your problem right now. Each one gives a small system + a next step you can do today.
+      </div>
+
+      <nav class="toc" aria-label="Table of contents">
+        <h2>Jump to a section</h2>
+        <a href="#audience">Who this is for</a><br/>
+        <a href="#start">Start here: choose a system</a><br/>
+        <a href="#weekly">Weekly plan in 15 minutes</a><br/>
+        <a href="#eisenhower">Eisenhower Matrix</a><br/>
+        <a href="#short">When you only have 30–60 minutes</a><br/>
+        <a href="#burnout">Stress and burnout</a><br/>
+        <a href="#reality">Work–school reality</a><br/>
+        <a href="#tools">Tools that reduce mental load</a><br/>
+        <a href="#sources">Sources / References</a>
+      </nav>
+
+      <section class="card" id="audience">
+        <h2>Who this is for</h2>
+        <p>This playbook is for <strong>nontraditional college students</strong> who work <strong>25–40+ hours/week</strong> while taking classes (often online or hybrid) and managing adult responsibilities (commuting, bills, family obligations, caregiving).</p>
+        <p><strong>What you need:</strong> a realistic way to plan fast, prioritize under pressure, make progress in short windows, and avoid burning out mid-semester.</p>
+      </section>
+
+      <section class="card" id="start">
+        <h2>Start Here: Choose a system that fits a real schedule (pick ONE for 7 days)</h2>
+        <p>When life is busy, the goal is <strong>minimum viable progress</strong>: do the smallest set of actions that still moves you forward.</p>
+        <ul>
+          <li><strong>Weekly plan + blocks</strong> (best if your week is predictable-ish)</li>
+          <li><strong>Short focus sessions</strong> (best if you’re exhausted after work)</li>
+          <li><strong>Prioritization first</strong> (best if everything feels urgent)</li>
+        </ul>
+        <p class="small">Sources: <a href="https://www.researchgate.net/profile/Abraham-Tesser/publication/232573913_Effects_of_Time-Management_Practices-on_College_Grades-on-College_G">Britton &amp; Tesser (1991)</a>, <a href="https://lsc.cornell.edu/managing-time/">Cornell Learning Strategies Center</a>.</p>
+      </section>
+
+      <section class="card" id="weekly">
+        <h2>Weekly Plan in 15 minutes: Deadlines → Blocks → “Minimum Wins”</h2>
+        <ol>
+          <li><strong>List deadlines</strong> (look in your LMS).</li>
+          <li><strong>Estimate effort</strong>: S=15–30 min, M=45–90 min, L=2+ hours (split it).</li>
+          <li><strong>Place blocks</strong> on a calendar where you actually have energy.</li>
+          <li>Define <strong>minimum wins</strong> for overloaded weeks: submit something vs. nothing.</li>
+        </ol>
+        <p class="small">Source: <a href="https://lsc.cornell.edu/managing-time/">Cornell time management</a>.</p>
+      </section>
+
+      <section class="card" id="eisenhower">
+        <h2>Prioritize when everything feels urgent: The Eisenhower Matrix</h2>
+        <p>Put your top tasks into urgent/important quadrants. Schedule “Important but Not Urgent” early to prevent emergencies.</p>
+        <p class="small">Source (PDF): <a href="https://sps.columbia.edu/sites/default/files/2023-08/Eisenhower%20Matrix.pdf">Columbia SPS Eisenhower Matrix</a>.</p>
+      </section>
+
+      <section class="card" id="short">
+        <h2>When you only have 30–60 minutes: Focus and finish something</h2>
+        <p>Use Pomodoro-style rounds (adjust timing as needed). Aim to finish one small piece you can save or submit.</p>
+        <p class="small">Sources: <a href="https://www.pomodorotechnique.com/">Pomodoro Technique</a>, <a href="https://www.coursera.org/learn/work-smarter-not-harder">Coursera</a>.</p>
+      </section>
+
+      <section class="card" id="burnout">
+        <h2>Stress and burnout: warning signs + micro-recovery habits</h2>
+        <p>Burnout can look like exhaustion, cynicism, and lower performance. Pick one micro-recovery habit for 7 days (10-minute decompression, boundary script, 2-minute reset).</p>
+        <ul>
+          <li><a href="https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/burnout/art-20046642">Mayo Clinic — burnout</a></li>
+          <li><a href="https://www.apa.org/topics/stress/manage-stress-tools">APA — stress tools</a></li>
+          <li><a href="https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health">NIMH — mental health basics</a></li>
+          <li><a href="https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend">Kelly McGonigal TED talk</a></li>
+        </ul>
+        <p class="small"><strong>Note:</strong> This guide is not medical advice.</p>
+      </section>
+
+      <section class="card" id="reality">
+        <h2>Work–school reality: protect time, communicate early, use support</h2>
+        <p>Working while enrolled is common and affects persistence. Communicate early when shifts disrupt plans.</p>
+        <ul>
+          <li><a href="https://www.aaup.org/academe/issues/2010-issues-2/understanding-working-college-student">Perna (2010), AAUP/Academe</a></li>
+          <li><a href="https://nces.ed.gov/pubs2002/2002012.pdf">NCES nontraditional report (PDF)</a></li>
+          <li><a href="https://collegeinfogeek.com/balance-work-and-school/">College Info Geek</a></li>
+        </ul>
+      </section>
+
+      <section class="card" id="tools">
+        <h2>Tools that reduce mental load: keep it simple</h2>
+        <p>Starter setup: <strong>Calendar (blocks + deadlines)</strong> + <strong>task list (next actions)</strong> + <strong>10-minute weekly review</strong>.</p>
+        <ul>
+          <li><a href="https://trello.com/">Trello</a></li>
+          <li><a href="https://todoist.com/">Todoist</a></li>
+          <li><a href="https://www.notion.so/">Notion</a></li>
+        </ul>
+      </section>
+
+      <section class="card" id="sources">
+        <h2>Sources / References</h2>
+        <p>This product builds from my Project 01 curated collection. In-text links provide attribution where ideas are used.</p>
+      </section>
+
+      <p class="small">PDF backup: <a href="project-02-synthesis-product.pdf">Download the PDF export</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap small">© 2026 Arnold Archaga • GitHub Pages site (arnoldarchaga)</div>
+  </footer>
+</body>
+</html>
